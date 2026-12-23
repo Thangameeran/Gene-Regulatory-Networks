@@ -1,0 +1,9 @@
+gene,in_degree,out_degree
+GENE_1,1,0
+GENE_2,1,0
+GENE_3,1,0
+GENE_4,1,0
+GENE_5,0,0
+GENE_6,0,0
+TF_A,0,2
+TF_B,0,2
